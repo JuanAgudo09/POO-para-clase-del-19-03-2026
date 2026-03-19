@@ -47,6 +47,7 @@ public class EmpleadoVentas extends Empleado{
     @Override
     public double calcularSalario() {
         return getSalarioBase() + (totalVentas * comision);
+
     }
 
 

@@ -9,6 +9,7 @@ public class EmpleadoAdministrativo extends Empleado{
     public EmpleadoAdministrativo(String nombre, int edad, double salarioBase, double bonificaion) {
         super(nombre, edad, salarioBase);
         this.bonificaion = bonificaion;
+
     }
 
     public double getBonificaion() {

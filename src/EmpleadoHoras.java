@@ -11,6 +11,7 @@ public class EmpleadoHoras extends Empleado {
         super(nombre, edad, salarioBase);
         this.horasTrabajadas = horasTrabajadas;
         this.valorHora = valorHora;
+
     }
 
     public int getHorasTrabajadas() {
