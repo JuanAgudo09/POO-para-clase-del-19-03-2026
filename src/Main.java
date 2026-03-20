@@ -20,6 +20,7 @@ public class Main {
         int opcion;
 
         do {
+            System.out.println("        ----------MENU----------");
             System.out.println("1. Registrar Empleado Administrativo");
             System.out.println("2. Registrar Empleado Ventas");
             System.out.println("3. Registrar Empleado Horas");
@@ -32,6 +33,7 @@ public class Main {
             System.out.println("10. Aumentar salario base");
             System.out.println("11. Mostrar mayores de edad");
             System.out.println("12. Salir");
+            System.out.println("Inregresa la opcion: ");
 
             opcion = sc.nextInt();
 
@@ -49,6 +51,10 @@ public class Main {
                     double bono = sc.nextDouble();
 
                     lstempleados.add(new EmpleadoAdministrativo(nombreA, edadA, salarioA, bono));
+
+                    sc.nextLine();
+                    System.out.println("--Presiona enter para volver al menu--");
+                    sc.nextLine();
                     break;
 
                 case 2:
@@ -65,6 +71,10 @@ public class Main {
                     double comision = sc.nextDouble();
 
                     lstempleados.add(new EmpleadoVentas(nombreV, edadV, salarioV, ventas, comision));
+
+                    sc.nextLine();
+                    System.out.println("--Presiona enter para volver al menu--");
+                    sc.nextLine();
                     break;
 
                 case 3:
@@ -79,18 +89,29 @@ public class Main {
                     double valor = sc.nextDouble();
 
                     lstempleados.add(new EmpleadoHoras(nombreH, edadH, 0, horas, valor));
+
+                    sc.nextLine();
+                    System.out.println("--Presiona enter para volver al menu--");
+                    sc.nextLine();
                     break;
 
 
                 case 4:
+                    sc.nextLine();
                     for (Empleado e : lstempleados) {
 
                         System.out.println(e);
                     }
+
+                    sc.nextLine();
+                    System.out.println("--Presiona enter para volver al menu--");
+                    sc.nextLine();
+
                     break;
 
 
                 case 5:
+                    sc.nextLine();
                     for(Empleado e : lstempleados){
                         if (e instanceof EmpleadoAdministrativo) {
 
@@ -98,9 +119,14 @@ public class Main {
                         }
 
                     }
+
+                    sc.nextLine();
+                    System.out.println("--Presiona enter para volver al menu--");
+                    sc.nextLine();
                     break;
 
                 case 6:
+                    sc.nextLine();
                     for(Empleado e : lstempleados){
                         if (e instanceof EmpleadoVentas) {
 
@@ -108,10 +134,15 @@ public class Main {
                         }
 
                     }
+
+                    sc.nextLine();
+                    System.out.println("--Presiona enter para volver al menu--");
+                    sc.nextLine();
                     break;
 
 
                 case 7:
+                    sc.nextLine();
                     for(Empleado e: lstempleados){
 
                         if (e instanceof EmpleadoHoras) {
@@ -119,6 +150,10 @@ public class Main {
                             System.out.println(e);
                         }
                     }
+
+                    sc.nextLine();
+                    System.out.println("--Presiona enter para volver al menu--");
+                    sc.nextLine();
                     break;
                 case 8:
                     sc.nextLine();
@@ -130,6 +165,10 @@ public class Main {
                             System.out.println(e);
                         }
                     }
+
+
+                    System.out.println("--Presiona enter para volver al menu--");
+                    sc.nextLine();
                     break;
 
                 case 9:
@@ -142,6 +181,10 @@ public class Main {
                             System.out.println("Salario: " + e.calcularSalario());
                         }
                     }
+
+                    sc.nextLine();
+                    System.out.println("--Presiona enter para volver al menu--");
+                    sc.nextLine();
                     break;
 
                 case 10:
@@ -157,6 +200,10 @@ public class Main {
                             e.setSalarioBase(e.getSalarioBase() + aumento);
                         }
                     }
+
+                    sc.nextLine();
+                    System.out.println("--Presiona enter para volver al menu--");
+                    sc.nextLine();
                     break;
 
                 case 11:
@@ -165,6 +212,10 @@ public class Main {
                             System.out.println(e);
                         }
                     }
+
+                    sc.nextLine();
+                    System.out.println("--Presiona enter para volver al menu--");
+                    sc.nextLine();
                     break;
 
                 case 12:

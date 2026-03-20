@@ -32,7 +32,7 @@ public class EmpleadoHoras extends Empleado {
 
     @Override
     public String toString() {
-        return super.toString() + "EmpleadoHoras{" +    // se usa la palabra super para poder acceder a los atributos de la clase padre sumados con la clase hija
+        return super.toString() + "EmpleadoHoras{" +
                 "horasTrabajadas=" + horasTrabajadas +
                 ", valorHora=" + valorHora +
                 '}';
